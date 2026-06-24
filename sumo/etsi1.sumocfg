@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file    value="etsi1.net.xml"/>
+        <route-files value="etsi1.rou.xml"/>
+    </input>
+    <time>
+        <begin       value="0"/>
+        <end         value="1260.0"/>
+        <step-length value="0.1"/>
+    </time>
+    <processing>
+        <ignore-route-errors value="true"/>
+    </processing>
+</configuration>

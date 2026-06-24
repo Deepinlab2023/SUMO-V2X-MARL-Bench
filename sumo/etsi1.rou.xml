@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" carFollowModel="ACC"
+           minGap="2.0" tau="1.5"
+           accel="2.0" decel="4.5"
+           maxSpeed="83.33"
+           speedFactor="0.8333" speedDev="0.1"/>
+
+    <route id="ring_N" edges="e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W"/>
+    <route id="ring_S" edges="e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E e_S e_W e_N e_E"/>
+
+    <vehicle id="N_0" type="car" route="ring_N" depart="0" departPos="1.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_1" type="car" route="ring_N" depart="0" departPos="167.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_2" type="car" route="ring_N" depart="0" departPos="334.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_3" type="car" route="ring_N" depart="0" departPos="501.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_4" type="car" route="ring_N" depart="0" departPos="667.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_5" type="car" route="ring_N" depart="0" departPos="834.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_6" type="car" route="ring_N" depart="0" departPos="1001.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_7" type="car" route="ring_N" depart="0" departPos="1167.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_8" type="car" route="ring_N" depart="0" departPos="1334.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_9" type="car" route="ring_N" depart="0" departPos="1501.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_10" type="car" route="ring_N" depart="0" departPos="1667.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_11" type="car" route="ring_N" depart="0" departPos="1834.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="N_12" type="car" route="ring_N" depart="0" departPos="1.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_13" type="car" route="ring_N" depart="0" departPos="167.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_14" type="car" route="ring_N" depart="0" departPos="334.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_15" type="car" route="ring_N" depart="0" departPos="501.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_16" type="car" route="ring_N" depart="0" departPos="667.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_17" type="car" route="ring_N" depart="0" departPos="834.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_18" type="car" route="ring_N" depart="0" departPos="1001.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_19" type="car" route="ring_N" depart="0" departPos="1167.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_20" type="car" route="ring_N" depart="0" departPos="1334.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_21" type="car" route="ring_N" depart="0" departPos="1501.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_22" type="car" route="ring_N" depart="0" departPos="1667.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_23" type="car" route="ring_N" depart="0" departPos="1834.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="N_24" type="car" route="ring_N" depart="0" departPos="1.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_25" type="car" route="ring_N" depart="0" departPos="167.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_26" type="car" route="ring_N" depart="0" departPos="334.33" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_27" type="car" route="ring_N" depart="0" departPos="501.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_28" type="car" route="ring_N" depart="0" departPos="667.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_29" type="car" route="ring_N" depart="0" departPos="834.33" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_30" type="car" route="ring_N" depart="0" departPos="1001.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_31" type="car" route="ring_N" depart="0" departPos="1167.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_32" type="car" route="ring_N" depart="0" departPos="1334.33" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_33" type="car" route="ring_N" depart="0" departPos="1501.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_34" type="car" route="ring_N" depart="0" departPos="1667.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="N_35" type="car" route="ring_N" depart="0" departPos="1834.33" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_0" type="car" route="ring_S" depart="0" departPos="1.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_1" type="car" route="ring_S" depart="0" departPos="167.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_2" type="car" route="ring_S" depart="0" departPos="334.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_3" type="car" route="ring_S" depart="0" departPos="501.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_4" type="car" route="ring_S" depart="0" departPos="667.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_5" type="car" route="ring_S" depart="0" departPos="834.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_6" type="car" route="ring_S" depart="0" departPos="1001.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_7" type="car" route="ring_S" depart="0" departPos="1167.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_8" type="car" route="ring_S" depart="0" departPos="1334.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_9" type="car" route="ring_S" depart="0" departPos="1501.00" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_10" type="car" route="ring_S" depart="0" departPos="1667.67" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_11" type="car" route="ring_S" depart="0" departPos="1834.33" departSpeed="69.44" departLane="0"/>
+    <vehicle id="S_12" type="car" route="ring_S" depart="0" departPos="1.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_13" type="car" route="ring_S" depart="0" departPos="167.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_14" type="car" route="ring_S" depart="0" departPos="334.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_15" type="car" route="ring_S" depart="0" departPos="501.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_16" type="car" route="ring_S" depart="0" departPos="667.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_17" type="car" route="ring_S" depart="0" departPos="834.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_18" type="car" route="ring_S" depart="0" departPos="1001.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_19" type="car" route="ring_S" depart="0" departPos="1167.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_20" type="car" route="ring_S" depart="0" departPos="1334.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_21" type="car" route="ring_S" depart="0" departPos="1501.00" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_22" type="car" route="ring_S" depart="0" departPos="1667.67" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_23" type="car" route="ring_S" depart="0" departPos="1834.33" departSpeed="69.44" departLane="1"/>
+    <vehicle id="S_24" type="car" route="ring_S" depart="0" departPos="1.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_25" type="car" route="ring_S" depart="0" departPos="167.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_26" type="car" route="ring_S" depart="0" departPos="334.33" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_27" type="car" route="ring_S" depart="0" departPos="501.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_28" type="car" route="ring_S" depart="0" departPos="667.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_29" type="car" route="ring_S" depart="0" departPos="834.33" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_30" type="car" route="ring_S" depart="0" departPos="1001.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_31" type="car" route="ring_S" depart="0" departPos="1167.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_32" type="car" route="ring_S" depart="0" departPos="1334.33" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_33" type="car" route="ring_S" depart="0" departPos="1501.00" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_34" type="car" route="ring_S" depart="0" departPos="1667.67" departSpeed="69.44" departLane="2"/>
+    <vehicle id="S_35" type="car" route="ring_S" depart="0" departPos="1834.33" departSpeed="69.44" departLane="2"/>
+</routes>
