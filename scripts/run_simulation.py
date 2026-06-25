@@ -22,7 +22,7 @@ SUMO_DIR  = REPO_ROOT / "sumo"
 DATA_DIR  = REPO_ROOT / "data" / "raw"
 
 
-def run(scenario: str, sim_duration: float):
+def run(scenario: str, sim_duration: float, gui: bool = False):
     cfg = SUMO_DIR / f"{scenario}.sumocfg"
     if not cfg.exists():
         print(f"ERROR: {cfg} not found — run generate_sumo_files.py first.")
@@ -34,8 +34,9 @@ def run(scenario: str, sim_duration: float):
     warmup_steps = round(WARMUP_S / SIM_STEP_S)
     total_steps  = round(sim_duration / SIM_STEP_S)
 
+    binary = "sumo-gui" if gui else "sumo"
     traci.start([
-        "sumo", "-c", str(cfg),
+        binary, "-c", str(cfg),
         "--no-step-log",
         "--no-warnings",
         "--collision.action", "teleport",
@@ -88,8 +89,10 @@ def main():
     parser.add_argument("--scenario", required=True, choices=list(SCENARIOS.keys()))
     parser.add_argument("--sim-duration", type=float, default=SIM_DURATION_S,
                         help=f"Override sim duration in seconds (default {SIM_DURATION_S})")
+    parser.add_argument("--gui", action="store_true",
+                        help="Open sumo-gui so you can watch while data is collected")
     args = parser.parse_args()
-    run(args.scenario, args.sim_duration)
+    run(args.scenario, args.sim_duration, gui=args.gui)
 
 
 if __name__ == "__main__":

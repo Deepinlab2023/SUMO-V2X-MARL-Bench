@@ -11,5 +11,6 @@
     </time>
     <processing>
         <ignore-route-errors value="true"/>
+        <max-depart-delay    value="0"/>
     </processing>
 </configuration>

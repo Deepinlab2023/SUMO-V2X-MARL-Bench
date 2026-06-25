@@ -20,6 +20,7 @@ ETSI density is total (both directions combined):
 Usage: python generate_sumo_files.py --scenario etsi1
 """
 import argparse
+import random
 import subprocess
 import sys
 from pathlib import Path
@@ -121,41 +122,33 @@ def build_routes(scenario: str, sc: dict) -> tuple[Path, int]:
         f'           minGap="{ACC_MIN_GAP}" tau="1.5"',
         f'           accel="2.0" decel="4.5"',
         f'           maxSpeed="{round(road_speed_ms, 2)}"',
-        f'           speedFactor="{SPEED_FACTOR}" speedDev="0.1"/>',
+        f'           speedFactor="{SPEED_FACTOR}" speedDev="0.15"/>',
         "",
         f'    <route id="ring_N" edges="{_loop_route(0)}"/>',
         f'    <route id="ring_S" edges="{_loop_route(2)}"/>',
         "",
     ]
 
-    # If the actual bumper-to-bumper gap is smaller than the ACC safe departure
-    # gap at target speed, vehicles can't insert at speed → start from rest.
-    # SUMO will naturally develop stop-and-go dynamics for these congested cases.
-    VEHICLE_LENGTH_M = 5.0
-    safe_depart_gap  = 1.5 * speed_ms + ACC_MIN_GAP   # ACC gap at target speed
-    actual_gap       = spacing - VEHICLE_LENGTH_M
-    depart_speed     = f"{speed_ms:.2f}" if actual_gap >= safe_depart_gap else "0"
+    # Always depart from rest: position jitter can create gaps smaller than
+    # the ACC safe-departure distance at target speed, causing insertions to
+    # fail.  Starting at v=0 needs only minGap=2 m, which is always satisfied.
+    # The 60 s warm-up is enough to reach the ACC equilibrium speed.
+    depart_speed = "0"
 
-    vid = 0
-    for lane_idx in range(N_LANES):
-        for j in range(n_per_lane):
-            pos = VIEWPORT_BUF + j * spacing
-            lines.append(
-                f'    <vehicle id="N_{vid}" type="car" route="ring_N" '
-                f'depart="0" departPos="{pos:.2f}" '
-                f'departSpeed="{depart_speed}" departLane="{lane_idx}"/>'
-            )
-            vid += 1
-    vid = 0
-    for lane_idx in range(N_LANES):
-        for j in range(n_per_lane):
-            pos = VIEWPORT_BUF + j * spacing
-            lines.append(
-                f'    <vehicle id="S_{vid}" type="car" route="ring_S" '
-                f'depart="0" departPos="{pos:.2f}" '
-                f'departSpeed="{depart_speed}" departLane="{lane_idx}"/>'
-            )
-            vid += 1
+    # random_free: SUMO finds a free random spot for every vehicle at t=0.
+    # Handles all densities without manual position arithmetic.
+    for vid in range(n_per_dir):
+        lines.append(
+            f'    <vehicle id="N_{vid}" type="car" route="ring_N" '
+            f'depart="0" departPos="random_free" '
+            f'departSpeed="{depart_speed}" departLane="free"/>'
+        )
+    for vid in range(n_per_dir):
+        lines.append(
+            f'    <vehicle id="S_{vid}" type="car" route="ring_S" '
+            f'depart="0" departPos="random_free" '
+            f'departSpeed="{depart_speed}" departLane="free"/>'
+        )
 
     lines += ["</routes>", ""]
     rou = SUMO_DIR / f"{scenario}.rou.xml"
@@ -183,6 +176,7 @@ def build_cfg(scenario: str) -> Path:
     </time>
     <processing>
         <ignore-route-errors value="true"/>
+        <max-depart-delay    value="0"/>
     </processing>
 </configuration>
 """)

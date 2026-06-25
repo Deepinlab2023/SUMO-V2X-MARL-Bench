@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- generated on 2026-06-24 16:00:44 by Eclipse SUMO netconvert Version 1.20.0
+<!-- generated on 2026-06-25 15:37:38 by Eclipse SUMO netconvert Version 1.20.0
 <configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
 
     <input>
@@ -25,63 +25,63 @@
     <location netOffset="1.00,15.00" convBoundary="0.00,0.00,2002.00,30.00" origBoundary="-1.00,-15.00,2001.00,15.00" projParameter="!"/>
 
     <edge id=":nNE_0" function="internal">
-        <lane id=":nNE_0_0" index="0" speed="53.33" length="2.58" shape="1992.40,22.00 1993.10,21.90 1993.60,21.60 1993.90,21.10 1994.00,20.40"/>
-        <lane id=":nNE_0_1" index="1" speed="53.33" length="7.74" shape="1992.40,25.20 1994.50,24.90 1996.00,24.00 1996.90,22.50 1997.20,20.40"/>
-        <lane id=":nNE_0_2" index="2" speed="53.33" length="12.90" shape="1992.40,28.40 1995.90,27.90 1998.40,26.40 1999.90,23.90 2000.40,20.40"/>
+        <lane id=":nNE_0_0" index="0" speed="53.33" length="3.23" width="4.00" shape="1990.00,20.00 1990.88,19.88 1991.50,19.50 1991.88,18.88 1992.00,18.00"/>
+        <lane id=":nNE_0_1" index="1" speed="53.33" length="9.68" width="4.00" shape="1990.00,24.00 1992.62,23.62 1994.50,22.50 1995.62,20.62 1996.00,18.00"/>
+        <lane id=":nNE_0_2" index="2" speed="53.33" length="16.13" width="4.00" shape="1990.00,28.00 1994.38,27.38 1997.50,25.50 1999.38,22.38 2000.00,18.00"/>
     </edge>
     <edge id=":nNW_0" function="internal">
-        <lane id=":nNW_0_0" index="0" speed="53.33" length="2.58" shape="8.00,20.40 8.10,21.10 8.40,21.60 8.90,21.90 9.60,22.00"/>
-        <lane id=":nNW_0_1" index="1" speed="53.33" length="7.74" shape="4.80,20.40 5.10,22.50 6.00,24.00 7.50,24.90 9.60,25.20"/>
-        <lane id=":nNW_0_2" index="2" speed="53.33" length="12.90" shape="1.60,20.40 2.10,23.90 3.60,26.40 6.10,27.90 9.60,28.40"/>
+        <lane id=":nNW_0_0" index="0" speed="53.33" length="3.23" width="4.00" shape="10.00,18.00 10.12,18.88 10.50,19.50 11.12,19.88 12.00,20.00"/>
+        <lane id=":nNW_0_1" index="1" speed="53.33" length="9.68" width="4.00" shape="6.00,18.00 6.38,20.62 7.50,22.50 9.38,23.62 12.00,24.00"/>
+        <lane id=":nNW_0_2" index="2" speed="53.33" length="16.13" width="4.00" shape="2.00,18.00 2.62,22.38 4.50,25.50 7.62,27.38 12.00,28.00"/>
     </edge>
     <edge id=":nSE_0" function="internal">
-        <lane id=":nSE_0_0" index="0" speed="53.33" length="2.58" shape="1994.00,9.60 1993.90,8.90 1993.60,8.40 1993.10,8.10 1992.40,8.00"/>
-        <lane id=":nSE_0_1" index="1" speed="53.33" length="7.74" shape="1997.20,9.60 1996.90,7.50 1996.00,6.00 1994.50,5.10 1992.40,4.80"/>
-        <lane id=":nSE_0_2" index="2" speed="53.33" length="12.90" shape="2000.40,9.60 1999.90,6.10 1998.40,3.60 1995.90,2.10 1992.40,1.60"/>
+        <lane id=":nSE_0_0" index="0" speed="53.33" length="3.23" width="4.00" shape="1992.00,12.00 1991.88,11.12 1991.50,10.50 1990.88,10.12 1990.00,10.00"/>
+        <lane id=":nSE_0_1" index="1" speed="53.33" length="9.68" width="4.00" shape="1996.00,12.00 1995.62,9.38 1994.50,7.50 1992.62,6.38 1990.00,6.00"/>
+        <lane id=":nSE_0_2" index="2" speed="53.33" length="16.13" width="4.00" shape="2000.00,12.00 1999.38,7.63 1997.50,4.50 1994.38,2.63 1990.00,2.00"/>
     </edge>
     <edge id=":nSW_0" function="internal">
-        <lane id=":nSW_0_0" index="0" speed="53.33" length="2.58" shape="9.60,8.00 8.90,8.10 8.40,8.40 8.10,8.90 8.00,9.60"/>
-        <lane id=":nSW_0_1" index="1" speed="53.33" length="7.74" shape="9.60,4.80 7.50,5.10 6.00,6.00 5.10,7.50 4.80,9.60"/>
-        <lane id=":nSW_0_2" index="2" speed="53.33" length="12.90" shape="9.60,1.60 6.10,2.10 3.60,3.60 2.10,6.10 1.60,9.60"/>
+        <lane id=":nSW_0_0" index="0" speed="53.33" length="3.23" width="4.00" shape="12.00,10.00 11.12,10.12 10.50,10.50 10.12,11.12 10.00,12.00"/>
+        <lane id=":nSW_0_1" index="1" speed="53.33" length="9.68" width="4.00" shape="12.00,6.00 9.38,6.38 7.50,7.50 6.38,9.38 6.00,12.00"/>
+        <lane id=":nSW_0_2" index="2" speed="53.33" length="16.13" width="4.00" shape="12.00,2.00 7.63,2.62 4.50,4.50 2.63,7.62 2.00,12.00"/>
     </edge>
 
     <edge id="e_E" from="nNE" to="nSE" priority="-1">
-        <lane id="e_E_0" index="0" speed="90.00" length="10.80" shape="1994.00,20.40 1994.00,9.60"/>
-        <lane id="e_E_1" index="1" speed="90.00" length="10.80" shape="1997.20,20.40 1997.20,9.60"/>
-        <lane id="e_E_2" index="2" speed="90.00" length="10.80" shape="2000.40,20.40 2000.40,9.60"/>
+        <lane id="e_E_0" index="0" speed="90.00" length="6.00" width="4.00" shape="1992.00,18.00 1992.00,12.00"/>
+        <lane id="e_E_1" index="1" speed="90.00" length="6.00" width="4.00" shape="1996.00,18.00 1996.00,12.00"/>
+        <lane id="e_E_2" index="2" speed="90.00" length="6.00" width="4.00" shape="2000.00,18.00 2000.00,12.00"/>
     </edge>
     <edge id="e_N" from="nNW" to="nNE" priority="-1">
-        <lane id="e_N_0" index="0" speed="16.67" length="1982.80" shape="9.60,22.00 1992.40,22.00"/>
-        <lane id="e_N_1" index="1" speed="16.67" length="1982.80" shape="9.60,25.20 1992.40,25.20"/>
-        <lane id="e_N_2" index="2" speed="16.67" length="1982.80" shape="9.60,28.40 1992.40,28.40"/>
+        <lane id="e_N_0" index="0" speed="16.67" length="1978.00" width="4.00" shape="12.00,20.00 1990.00,20.00"/>
+        <lane id="e_N_1" index="1" speed="16.67" length="1978.00" width="4.00" shape="12.00,24.00 1990.00,24.00"/>
+        <lane id="e_N_2" index="2" speed="16.67" length="1978.00" width="4.00" shape="12.00,28.00 1990.00,28.00"/>
     </edge>
     <edge id="e_S" from="nSE" to="nSW" priority="-1">
-        <lane id="e_S_0" index="0" speed="16.67" length="1982.80" shape="1992.40,8.00 9.60,8.00"/>
-        <lane id="e_S_1" index="1" speed="16.67" length="1982.80" shape="1992.40,4.80 9.60,4.80"/>
-        <lane id="e_S_2" index="2" speed="16.67" length="1982.80" shape="1992.40,1.60 9.60,1.60"/>
+        <lane id="e_S_0" index="0" speed="16.67" length="1978.00" width="4.00" shape="1990.00,10.00 12.00,10.00"/>
+        <lane id="e_S_1" index="1" speed="16.67" length="1978.00" width="4.00" shape="1990.00,6.00 12.00,6.00"/>
+        <lane id="e_S_2" index="2" speed="16.67" length="1978.00" width="4.00" shape="1990.00,2.00 12.00,2.00"/>
     </edge>
     <edge id="e_W" from="nSW" to="nNW" priority="-1">
-        <lane id="e_W_0" index="0" speed="90.00" length="10.80" shape="8.00,9.60 8.00,20.40"/>
-        <lane id="e_W_1" index="1" speed="90.00" length="10.80" shape="4.80,9.60 4.80,20.40"/>
-        <lane id="e_W_2" index="2" speed="90.00" length="10.80" shape="1.60,9.60 1.60,20.40"/>
+        <lane id="e_W_0" index="0" speed="90.00" length="6.00" width="4.00" shape="10.00,12.00 10.00,18.00"/>
+        <lane id="e_W_1" index="1" speed="90.00" length="6.00" width="4.00" shape="6.00,12.00 6.00,18.00"/>
+        <lane id="e_W_2" index="2" speed="90.00" length="6.00" width="4.00" shape="2.00,12.00 2.00,18.00"/>
     </edge>
 
-    <junction id="nNE" type="priority" x="2002.00" y="30.00" incLanes="e_N_0 e_N_1 e_N_2" intLanes=":nNE_0_0 :nNE_0_1 :nNE_0_2" shape="2002.00,20.40 1992.40,20.40 1992.40,30.00 1995.33,29.73 1997.73,28.93 1999.60,27.60 2000.93,25.73 2001.73,23.33">
+    <junction id="nNE" type="priority" x="2002.00" y="30.00" incLanes="e_N_0 e_N_1 e_N_2" intLanes=":nNE_0_0 :nNE_0_1 :nNE_0_2" shape="2002.00,18.00 1990.00,18.00 1990.00,30.00 1993.67,29.67 1996.67,28.67 1999.00,27.00 2000.67,24.67 2001.67,21.67">
         <request index="0" response="000" foes="000" cont="0"/>
         <request index="1" response="000" foes="000" cont="0"/>
         <request index="2" response="000" foes="000" cont="0"/>
     </junction>
-    <junction id="nNW" type="priority" x="0.00" y="30.00" incLanes="e_W_0 e_W_1 e_W_2" intLanes=":nNW_0_0 :nNW_0_1 :nNW_0_2" shape="9.60,30.00 9.60,20.40 0.00,20.40 0.27,23.33 1.07,25.73 2.40,27.60 4.27,28.93 6.67,29.73">
+    <junction id="nNW" type="priority" x="0.00" y="30.00" incLanes="e_W_0 e_W_1 e_W_2" intLanes=":nNW_0_0 :nNW_0_1 :nNW_0_2" shape="12.00,30.00 12.00,18.00 0.00,18.00 0.33,21.67 1.33,24.67 3.00,27.00 5.33,28.67 8.33,29.67">
         <request index="0" response="000" foes="000" cont="0"/>
         <request index="1" response="000" foes="000" cont="0"/>
         <request index="2" response="000" foes="000" cont="0"/>
     </junction>
-    <junction id="nSE" type="priority" x="2002.00" y="0.00" incLanes="e_E_0 e_E_1 e_E_2" intLanes=":nSE_0_0 :nSE_0_1 :nSE_0_2" shape="1992.40,9.60 2002.00,9.60 2001.73,6.67 2000.93,4.27 1999.60,2.40 1997.73,1.07 1995.33,0.27 1992.40,0.00">
+    <junction id="nSE" type="priority" x="2002.00" y="0.00" incLanes="e_E_0 e_E_1 e_E_2" intLanes=":nSE_0_0 :nSE_0_1 :nSE_0_2" shape="1990.00,12.00 2002.00,12.00 2001.67,8.33 2000.67,5.33 1999.00,3.00 1996.67,1.33 1993.67,0.33 1990.00,0.00">
         <request index="0" response="000" foes="000" cont="0"/>
         <request index="1" response="000" foes="000" cont="0"/>
         <request index="2" response="000" foes="000" cont="0"/>
     </junction>
-    <junction id="nSW" type="priority" x="0.00" y="0.00" incLanes="e_S_0 e_S_1 e_S_2" intLanes=":nSW_0_0 :nSW_0_1 :nSW_0_2" shape="0.00,9.60 9.60,9.60 9.60,0.00 6.67,0.27 4.27,1.07 2.40,2.40 1.07,4.27 0.27,6.67">
+    <junction id="nSW" type="priority" x="0.00" y="0.00" incLanes="e_S_0 e_S_1 e_S_2" intLanes=":nSW_0_0 :nSW_0_1 :nSW_0_2" shape="0.00,12.00 12.00,12.00 12.00,0.00 8.33,0.33 5.33,1.33 3.00,3.00 1.33,5.33 0.33,8.33">
         <request index="0" response="000" foes="000" cont="0"/>
         <request index="1" response="000" foes="000" cont="0"/>
         <request index="2" response="000" foes="000" cont="0"/>
